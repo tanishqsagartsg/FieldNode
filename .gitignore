@@ -81,3 +81,4 @@ Desktop.ini
 # Visual Studio Solution User Options
 *.sln.docstates 
 # Visual Studio
+.vscode/
