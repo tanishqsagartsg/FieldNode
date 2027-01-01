@@ -1,2 +1,2 @@
-# FeildNode
-RTOS/ESPRESSIF learning with the help of this poject.
+# FieldNode
+RTOS/ESPRESSIF learning with the help of this project.
